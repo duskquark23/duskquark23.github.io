@@ -1,0 +1,1481 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久摸_视频创作与灵感社区_久久摸官方视频门户</title>
+<meta name="description" content="久久摸官方网站，专注于视频创作与灵感的官方社区。久久摸汇聚优质原创视频、创作者故事与专题企划，提供高清内容与专业创作工具，打造值得信赖的视频内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5a3c'/%3E%3Crect x='15' y='17' width='34' height='30' rx='6' fill='none' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M27 25l14 8-14 8z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#18202b;
+  --ink-soft:#465060;
+  --muted:#717b8c;
+  --line:#e3e7ee;
+  --bg:#ffffff;
+  --paper:#f6f7fb;
+  --brand:#ff5a3c;
+  --brand-deep:#e03c20;
+  --brand-soft:#fff0ec;
+  --accent:#1f6feb;
+  --accent-soft:#eaf2ff;
+  --ok:#128a5a;
+  --radius:18px;
+  --shadow:0 18px 44px rgba(24,32,43,.10);
+  --shadow-sm:0 8px 22px rgba(24,32,43,.07);
+  --sticky-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--sticky-h) + 12px)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.28;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,calc(100% - 44px));margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.section{padding:78px 0}
+.section-tight{padding:56px 0}
+.sec-head{max-width:780px;margin-bottom:34px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--brand-deep);background:var(--brand-soft);
+  padding:6px 12px;border-radius:999px;margin-bottom:14px;
+}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brand)}
+h2{font-size:clamp(24px,3.2vw,36px)}
+h3{font-size:19px}
+.lead{color:var(--ink-soft);margin-top:12px;font-size:16px}
+.muted{color:var(--muted)}
+.tag{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12px;color:var(--brand-deep);background:var(--brand-soft);
+  border:1px solid #ffd9cf;border-radius:999px;padding:3px 10px;white-space:nowrap;
+}
+.tag.blue{color:#1c5bbf;background:var(--accent-soft);border-color:#cfe0ff}
+.tag.green{color:var(--ok);background:#e9f7f0;border-color:#c6ecd9}
+.tag.gray{color:var(--ink-soft);background:#f1f3f7;border-color:#e2e6ee}
+
+/* ============ 公告 + 页头 吸顶 ============ */
+.sticky-shell{position:sticky;top:0;z-index:80}
+.notice-bar{
+  background:linear-gradient(90deg,#ff5a3c,#ff7d4d 55%,#ff9a3c);
+  color:#fff;font-size:13.5px;font-weight:600;
+}
+.notice-bar .wrap{
+  display:flex;align-items:center;gap:12px;min-height:40px;padding:7px 0;flex-wrap:wrap;
+}
+.notice-bar .badge{
+  background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.45);
+  border-radius:999px;padding:2px 9px;font-size:11px;letter-spacing:.08em;white-space:nowrap;
+}
+.notice-bar a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.notice-bar .n-more{margin-left:auto;font-weight:700;white-space:nowrap}
+.site-head{
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 4px 18px rgba(24,32,43,.04);
+}
+.head-inner{
+  display:flex;align-items:center;gap:26px;min-height:64px;padding:8px 0;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;background:var(--brand);
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;
+  box-shadow:0 6px 14px rgba(255,90,60,.32);
+}
+.brand-name{font-size:20px;font-weight:800;letter-spacing:.02em}
+.brand-sub{display:block;font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.14em}
+.main-nav{display:flex;align-items:center;gap:4px;margin-left:6px;flex-wrap:wrap}
+.main-nav a{
+  font-size:14.5px;font-weight:600;color:var(--ink-soft);
+  padding:8px 12px;border-radius:10px;transition:.18s;white-space:nowrap;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand-deep);background:var(--brand-soft)}
+.head-tools{display:flex;align-items:center;gap:10px;margin-left:auto}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:210px;border:1px solid var(--line);background:var(--paper);
+  border-radius:999px;padding:9px 38px 9px 16px;font-size:14px;color:var(--ink);
+  transition:.2s;outline:none;
+}
+.search-box input:focus{border-color:#ffb9a9;background:#fff;box-shadow:0 0 0 3px rgba(255,90,60,.13);width:240px}
+.search-box button{
+  position:absolute;right:4px;top:50%;transform:translateY(-50%);
+  border:0;background:transparent;width:30px;height:30px;border-radius:50%;
+  display:grid;place-items:center;color:var(--brand-deep);font-size:15px;
+}
+.search-hint{
+  position:absolute;right:0;top:calc(100% + 8px);min-width:230px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  box-shadow:var(--shadow-sm);padding:8px;display:none;font-size:13px;color:var(--ink-soft);
+}
+.search-hint.show{display:block}
+.search-hint strong{color:var(--brand-deep)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:999px;border:1px solid transparent;padding:11px 20px;
+  font-size:14px;font-weight:700;transition:.18s;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(255,90,60,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:#ffb9a9;color:var(--brand-deep);background:var(--brand-soft)}
+.btn-soft{background:var(--brand-soft);color:var(--brand-deep);border-color:#ffd9cf}
+.btn-soft:hover{background:#ffe3da}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:40px;place-items:center;color:var(--ink);
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:currentColor;position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:#fff}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:12px 4px;border-bottom:1px dashed var(--line);font-weight:600;color:var(--ink-soft);font-size:15px}
+.mobile-menu a:last-child{border-bottom:0}
+.mobile-menu .mm-search{display:flex;gap:8px;padding:14px 0}
+.mobile-menu input{flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;background:var(--paper)}
+
+/* ============ 首屏 左文右侧大图 + 数据条 ============ */
+.hero{padding:56px 0 62px;background:
+  radial-gradient(1200px 500px at 85% -10%,#ffe9e3 0%,rgba(255,255,255,0) 62%),
+  linear-gradient(180deg,#fff 0%,#fbfbfe 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);gap:52px;align-items:center}
+.hero-copy h1{font-size:clamp(32px,4.6vw,54px);letter-spacing:-.02em;line-height:1.12}
+.hero-copy h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero-copy h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;
+  background:rgba(255,90,60,.18);border-radius:6px;z-index:-1;
+}
+.hero-kicker{display:flex;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap}
+.hero-lead{margin-top:18px;font-size:17px;color:var(--ink-soft);max-width:56ch}
+.hero-intro{
+  margin-top:20px;padding:18px 20px;background:#fff;border:1px solid var(--line);
+  border-left:4px solid var(--brand);border-radius:0 14px 14px 0;
+  font-size:15px;color:var(--ink-soft);box-shadow:var(--shadow-sm);
+}
+.hero-actions{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:24px;font-weight:800;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:24px;overflow:hidden;border:1px solid #f0d6ce;
+  box-shadow:var(--shadow);background:#fff;
+}
+.hero-frame svg{display:block;width:100%;height:auto;aspect-ratio:16/11}
+.hero-float{
+  position:absolute;left:-18px;bottom:22px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:12px 16px;box-shadow:var(--shadow-sm);display:flex;gap:12px;align-items:center;
+  max-width:300px;
+}
+.hero-float .pulse{width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 0 rgba(255,90,60,.5);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,60,.45)}70%{box-shadow:0 0 0 12px rgba(255,90,60,0)}100%{box-shadow:0 0 0 0 rgba(255,90,60,0)}}
+.hero-float p{font-size:13px;color:var(--ink-soft);font-weight:600}
+.hero-float b{color:var(--brand-deep)}
+
+/* ============ 通用卡片/网格 ============ */
+.grid{display:grid;gap:22px;min-width:0}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;min-width:0;transition:.2s;box-shadow:0 2px 0 rgba(24,32,43,.02);
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-sm);border-color:#e9d7d1}
+.card h3{margin-bottom:8px}
+.card p{color:var(--ink-soft);font-size:14.5px}
+.thumb{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.thumb svg{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.meta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted);font-weight:600}
+.meta-row b{color:var(--ink-soft)}
+.card-actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;
+  font-size:12.5px;font-weight:700;color:var(--ink-soft);display:inline-flex;align-items:center;gap:6px;transition:.16s;
+}
+.mini-btn:hover{border-color:#ffb9a9;color:var(--brand-deep);background:var(--brand-soft)}
+.mini-btn.active{color:#fff;background:var(--brand);border-color:var(--brand)}
+.mini-btn.heart.active{background:#ff3d68;border-color:#ff3d68}
+.section-alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ============ 焦点内容（左大右列表） ============ */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:26px;align-items:start}
+.focus-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+.focus-main .thumb{border:0;border-radius:0}
+.focus-main .body{padding:22px}
+.focus-main h3{font-size:22px}
+.focus-list{display:grid;gap:12px}
+.focus-item{
+  display:flex;gap:14px;padding:14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;transition:.18s;align-items:flex-start;
+}
+.focus-item:hover{transform:translateY(-2px);box-shadow:var(--shadow-sm);border-color:#e9d7d1}
+.focus-item .num{
+  flex:0 0 34px;height:34px;border-radius:10px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:14px;
+}
+.focus-item h3{font-size:15.5px;margin-bottom:4px}
+.focus-item p{font-size:13px;color:var(--muted)}
+
+/* ============ 视频条目列表（单列列表） ============ */
+.video-list{display:grid;gap:14px}
+.video-item{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:.18s;
+}
+.video-item:hover{border-color:#e9d7d1;box-shadow:var(--shadow-sm)}
+.video-item h3{font-size:17px;margin-bottom:6px}
+.video-item p{font-size:14px;color:var(--ink-soft)}
+.video-item .tag-row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.video-item .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.video-item .metrics{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);font-weight:600}
+.video-item .metrics b{color:var(--ink-soft)}
+.video-thumb{width:196px;flex:0 0 auto}
+.video-thumb .thumb{border-radius:12px}
+.video-thumb .thumb svg{aspect-ratio:16/9}
+.watch-dot{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--brand-deep)}
+
+/* ============ 专题企划 ============ */
+.special-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.special-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;position:relative;overflow:hidden;min-width:0;
+}
+.special-card::before{
+  content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;
+  background:var(--brand-soft);
+}
+.special-card h3{position:relative}
+.special-card .status{position:relative;display:inline-flex;margin:10px 0;font-size:12px;font-weight:700;color:var(--ok);background:#e9f7f0;border:1px solid #c6ecd9;padding:3px 10px;border-radius:999px}
+.special-card .status.soon{color:#a15c00;background:#fff4e2;border-color:#ffdfb0}
+.special-list{display:grid;gap:9px;margin-top:12px;position:relative}
+.special-list li{font-size:13.5px;color:var(--ink-soft);padding-left:16px;position:relative}
+.special-list li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--brand)}
+
+/* ============ 作者区（双列简介） ============ */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author-card{
+  display:flex;gap:16px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:20px;min-width:0;transition:.18s;
+}
+.author-card:hover{box-shadow:var(--shadow-sm);border-color:#e9d7d1}
+.avatar{
+  flex:0 0 58px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-weight:800;font-size:20px;letter-spacing:.02em;
+}
+.avatar.a1{background:linear-gradient(135deg,#ff7a59,#ff5a3c)}
+.avatar.a2{background:linear-gradient(135deg,#5b8def,#3d6fe0)}
+.avatar.a3{background:linear-gradient(135deg,#2fb37f,#128a5a)}
+.avatar.a4{background:linear-gradient(135deg,#9b6cf0,#7444d6)}
+.avatar.a5{background:linear-gradient(135deg,#f2a33c,#e07c1e)}
+.author-body{min-width:0}
+.author-body h3{font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-body .role{font-size:12px;color:var(--brand-deep);font-weight:700}
+.author-body p{font-size:13.5px;color:var(--ink-soft);margin-top:8px}
+.author-stats{display:flex;gap:14px;margin-top:10px;font-size:12.5px;color:var(--muted);font-weight:600;flex-wrap:wrap}
+.author-stats b{color:var(--ink)}
+.author-actions{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+
+/* ============ 评论（双列短评） ============ */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0;
+}
+.comment-head{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.comment-head .avatar{width:36px;height:36px;flex-basis:36px;font-size:14px}
+.comment-head b{font-size:14px}
+.comment-head span{font-size:12px;color:var(--muted)}
+.comment p{font-size:14px;color:var(--ink-soft)}
+.comment .stars{color:#f2a33c;font-size:13px;letter-spacing:2px;margin-top:8px}
+.rating-summary{
+  display:flex;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:20px;margin-bottom:22px;flex-wrap:wrap;
+}
+.rating-summary .score{font-size:44px;font-weight:800;color:var(--brand-deep);line-height:1}
+.rating-summary .score small{font-size:15px;color:var(--muted);font-weight:600}
+.rating-bars{flex:1;min-width:220px;display:grid;gap:7px}
+.rating-bars div{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);font-weight:600}
+.rating-bars .bar{height:7px;border-radius:999px;background:#eee;overflow:hidden;flex:1}
+.rating-bars .bar i{display:block;height:100%;background:linear-gradient(90deg,#ff9a3c,#ff5a3c);border-radius:999px}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:12px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  transition:.18s;
+}
+details[open]{border-color:#ffd0c4;box-shadow:var(--shadow-sm)}
+summary{
+  cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;align-items:center;gap:10px;
+}
+summary::-webkit-details-marker{display:none}
+summary::before{
+  content:"+";width:22px;height:22px;border-radius:7px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:15px;font-weight:800;flex:0 0 22px;transition:.18s;
+}
+details[open] summary::before{content:"–";background:var(--brand);color:#fff}
+details p{font-size:14px;color:var(--ink-soft);margin-top:12px;padding-left:32px}
+
+/* ============ 深度解析（关键词解析 800+ 字） ============ */
+.analysis{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,0.62fr);gap:34px;align-items:start;
+}
+.analysis-body h3{margin-top:26px;font-size:19px;color:var(--ink)}
+.analysis-body h3:first-child{margin-top:0}
+.analysis-body p{font-size:15px;color:var(--ink-soft);margin-top:10px}
+.analysis-aside{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow-sm);position:sticky;top:calc(var(--sticky-h) + 20px);
+}
+.analysis-aside h3{font-size:17px;margin-bottom:12px}
+.analysis-aside .kv{display:grid;gap:12px}
+.analysis-aside .kv div{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;border-bottom:1px dashed var(--line);padding-bottom:10px}
+.analysis-aside .kv span{color:var(--muted);font-weight:600}
+.analysis-aside .kv b{color:var(--brand-deep);text-align:right}
+.quote{
+  margin-top:20px;background:var(--brand-soft);border:1px solid #ffd9cf;border-radius:12px;
+  padding:16px;font-size:13.5px;color:#8a3a25;font-weight:600;
+}
+
+/* ============ 合作/动态/投稿 ============ */
+.partner-row{display:flex;gap:14px;flex-wrap:wrap}
+.partner{
+  flex:1 1 150px;min-width:140px;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:16px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--ink-soft);
+}
+.partner .dot{width:26px;height:26px;border-radius:8px;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-deep);font-size:12px}
+.news-list{display:grid;gap:12px}
+.news-item{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;align-items:flex-start}
+.news-item time{flex:0 0 78px;font-size:12.5px;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);border-radius:8px;padding:4px 8px;text-align:center}
+.news-item h3{font-size:15px;margin-bottom:4px}
+.news-item p{font-size:13px;color:var(--muted)}
+.contact-band{
+  background:linear-gradient(135deg,#1d2632,#2b3648);color:#fff;border-radius:22px;padding:34px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;
+}
+.contact-band h2{color:#fff}
+.contact-band p{color:#c7d0dd;margin-top:10px;font-size:15px}
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap}
+.contact-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+.contact-band .btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff;color:#fff}
+
+/* ============ 页脚 ============ */
+.site-foot{background:#121821;color:#b9c2cf;padding:56px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:32px}
+.site-foot h3{color:#fff;font-size:15px;margin-bottom:14px}
+.site-foot a{color:#b9c2cf;font-size:13.5px;display:block;padding:4px 0;transition:.16s}
+.site-foot a:hover{color:#fff}
+.foot-brand{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.foot-brand .brand-mark{box-shadow:none}
+.foot-brand b{color:#fff;font-size:18px}
+.site-foot p{font-size:13.5px;color:#8e99a8;line-height:1.8}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#7d8899;
+}
+
+/* ============ Toast / 弹窗 / 回到顶部 ============ */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#18202b;color:#fff;padding:11px 20px;border-radius:999px;font-size:13.5px;font-weight:600;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.24s;z-index:120;max-width:calc(100% - 40px);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,18,26,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:22px;z-index:110;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:28px;box-shadow:var(--shadow);
+  max-height:88vh;overflow:auto;
+}
+.modal h3{font-size:20px;margin-bottom:8px}
+.modal p{font-size:14px;color:var(--ink-soft)}
+.modal .field{margin-top:14px}
+.modal .field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--ink-soft)}
+.modal .field input,.modal .field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;background:var(--paper);
+}
+.modal .field textarea{min-height:90px;resize:vertical}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--ink);display:grid;place-items:center;
+  box-shadow:var(--shadow-sm);opacity:0;pointer-events:none;transition:.24s;z-index:70;font-size:18px;font-weight:800;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{color:var(--brand-deep);border-color:#ffb9a9}
+
+/* ============ 响应式 ============ */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-copy h1{font-size:clamp(30px,5.4vw,44px)}
+  .focus-grid{grid-template-columns:1fr}
+  .analysis{grid-template-columns:1fr}
+  .analysis-aside{position:static}
+  .special-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  :root{--sticky-h:108px}
+  .main-nav{display:none}
+  .head-tools .search-box{display:none}
+  .nav-toggle{display:grid}
+  .head-inner{gap:12px}
+  .video-item{grid-template-columns:1fr}
+  .video-thumb{width:100%}
+  .contact-band{grid-template-columns:1fr;padding:26px}
+}
+@media (max-width:680px){
+  .wrap{width:calc(100% - 28px)}
+  .section{padding:54px 0}
+  .grid-2,.grid-3,.grid-4,.author-grid,.comment-grid,.special-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .hero-float{position:static;margin-top:14px;left:0;max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+  .rating-summary{gap:14px}
+  .notice-bar .n-more{margin-left:0;width:100%}
+  .to-top{right:14px;bottom:16px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell" id="top">
+  <!-- 公告条 -->
+  <div class="notice-bar" role="region" aria-label="平台公告">
+    <div class="wrap">
+      <span class="badge">官方发布</span>
+      <span>全新「久久摸·冬日影像季」专题上线，首批 24 支精品短片开放观看；创作者投稿通道同步开启。</span>
+      <a href="#special">查看专题</a>
+      <a class="n-more" href="#contact">立即报名 →</a>
+    </div>
+  </div>
+
+  <!-- 页头 -->
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="久久摸官方网站首页">
+        <span class="brand-mark" aria-hidden="true">久</span>
+        <span>
+          <span class="brand-name">久久摸</span>
+          <span class="brand-sub">OFFICIAL VIDEO</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">视频流</a>
+        <a href="#special">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#reviews">口碑评价</a>
+        <a href="#analysis">品牌解析</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <label class="sr-only" for="searchMain">搜索久久摸内容</label>
+          <input id="searchMain" type="search" placeholder="搜索视频 / 创作者 / 专题" autocomplete="off">
+          <button type="button" id="searchBtn" aria-label="搜索">🔍</button>
+          <div class="search-hint" id="searchHint" role="status"></div>
+        </div>
+        <a class="btn btn-primary" href="#contact">创作者入驻</a>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="wrap">
+        <a href="#focus">焦点内容</a>
+        <a href="#videos">热门视频流</a>
+        <a href="#special">专题企划</a>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#analysis">品牌关键词解析</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">常见问题</a>
+        <div class="mm-search">
+          <label class="sr-only" for="searchMobile">移动端搜索</label>
+          <input id="searchMobile" type="search" placeholder="搜索久久摸内容">
+          <button class="btn btn-primary" type="button" id="searchMobileBtn">搜索</button>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- S2 品牌首屏 -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="hero-kicker">
+        <span class="tag">官方网站</span>
+        <span class="tag blue">视频品牌门户</span>
+        <span class="tag gray">持续运营中</span>
+      </div>
+      <h1 id="heroTitle">久久摸<br>让每一次观看，都摸到<span>创作的</span>温度</h1>
+      <p class="hero-lead">久久摸是专注于原创视频与创作者内容生态的官方平台。我们以高清影像、真实记录与专业制作标准，把生活里值得被看见的瞬间，做成能反复回味的故事。</p>
+      <div class="hero-intro">
+        作为国内领先的久久摸品牌视频门户，企业持续深耕视频创作垂直领域，为创作者与企业搭建高品质内容生态。我们坚持原创、正版与高清输出，以社区化的运营方式陪伴每一位热爱影像的人，提供值得信赖的观看与创作体验。
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#videos">观看精品内容</a>
+        <a class="btn btn-ghost" href="#creators">认识创作者</a>
+        <a class="btn btn-soft" href="#contact">投稿入口</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>12,800+</b><span>原创视频作品</span></div>
+        <div class="stat"><b>1.6 亿</b><span>累计播放量</span></div>
+        <div class="stat"><b>420 位</b><span>签约创作者</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <svg viewBox="0 0 640 440" role="img" aria-label="久久摸视频品牌首页主视觉：创作者在暖色灯光下用相机拍摄城市街景">
+          <defs>
+            <linearGradient id="heroSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffd9c9"/>
+              <stop offset="1" stop-color="#ff8a63"/>
+            </linearGradient>
+            <linearGradient id="heroGround" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2a2437"/>
+              <stop offset="1" stop-color="#4a3550"/>
+            </linearGradient>
+            <linearGradient id="heroLens" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff3e8"/>
+              <stop offset="1" stop-color="#ffb27a"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="440" fill="url(#heroSky)"/>
+          <circle cx="505" cy="102" r="54" fill="#fff4df" opacity=".95"/>
+          <rect x="0" y="286" width="640" height="154" fill="url(#heroGround)"/>
+          <rect x="34" y="196" width="74" height="120" rx="6" fill="#5c405c" opacity=".85"/>
+          <rect x="120" y="164" width="60" height="152" rx="6" fill="#6b4a68" opacity=".9"/>
+          <rect x="194" y="214" width="52" height="102" rx="6" fill="#4c3550" opacity=".9"/>
+          <rect x="462" y="176" width="66" height="140" rx="6" fill="#5c405c" opacity=".85"/>
+          <rect x="540" y="208" width="58" height="108" rx="6" fill="#6b4a68" opacity=".9"/>
+          <!-- 相机 -->
+          <rect x="228" y="250" width="184" height="112" rx="16" fill="#1e2330"/>
+          <rect x="252" y="232" width="70" height="26" rx="8" fill="#2f3748"/>
+          <circle cx="326" cy="306" r="44" fill="#10141d"/>
+          <circle cx="326" cy="306" r="34" fill="url(#heroLens)"/>
+          <circle cx="326" cy="306" r="17" fill="#2a1f36" opacity=".55"/>
+          <circle cx="315" cy="294" r="7" fill="#fff" opacity=".85"/>
+          <rect x="382" y="272" width="20" height="10" rx="4" fill="#ff5a3c"/>
+          <!-- 创作者剪影 -->
+          <circle cx="196" cy="236" r="20" fill="#241c30"/>
+          <path d="M160 330c0-28 16-46 36-46s36 18 36 46z" fill="#241c30"/>
+          <path d="M152 330h88" stroke="#ffcf9e" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+          <!-- 播放符号 -->
+          <circle cx="552" cy="330" r="30" fill="#ffffff" opacity=".92"/>
+          <path d="M545 316l20 14-20 14z" fill="#ff5a3c"/>
+          <rect x="60" y="356" width="200" height="9" rx="4" fill="#fff" opacity=".45"/>
+          <rect x="60" y="376" width="132" height="9" rx="4" fill="#fff" opacity=".3"/>
+        </svg>
+      </div>
+      <div class="hero-float">
+        <span class="pulse" aria-hidden="true"></span>
+        <p><b>本周更新 36 条</b> · 城市探索 / 创作幕后 / 治愈影像</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 焦点内容 -->
+<section class="section" id="focus" aria-labelledby="focusTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Focus 焦点推荐</span>
+      <h2 id="focusTitle">久久摸本周焦点：在真实影像里，摸到城市的呼吸</h2>
+      <p class="lead">编辑团队从近期投稿中选出三组值得停留的内容。它们不追逐流量，而把镜头对准具体的人、具体的街道，和那些愿意被反复观看的细节。</p>
+    </div>
+    <div class="focus-grid">
+      <article class="focus-main">
+        <div class="thumb">
+          <svg viewBox="0 0 720 405" role="img" aria-label="焦点封面：清晨巷口早餐摊的蒸汽与暖色灯光">
+            <defs>
+              <linearGradient id="f1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#25303f"/>
+                <stop offset="1" stop-color="#3e2e33"/>
+              </linearGradient>
+              <radialGradient id="f1l" cx=".35" cy=".5" r=".7">
+                <stop offset="0" stop-color="#ffd9a0"/>
+                <stop offset="1" stop-color="#ff8a5c" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="720" height="405" fill="url(#f1)"/>
+            <rect x="0" y="300" width="720" height="105" fill="#161d26"/>
+            <ellipse cx="300" cy="286" rx="280" ry="150" fill="url(#f1l)" opacity=".55"/>
+            <rect x="230" y="238" width="230" height="70" rx="8" fill="#4b3a34"/>
+            <rect x="244" y="222" width="202" height="18" rx="6" fill="#6a5148"/>
+            <circle cx="316" cy="176" r="18" fill="#f7d9a8" opacity=".9"/>
+            <circle cx="360" cy="160" r="12" fill="#fbe6bd" opacity=".85"/>
+            <circle cx="398" cy="184" r="15" fill="#f7d9a8" opacity=".7"/>
+            <rect x="492" y="286" width="120" height="9" rx="4" fill="#ffb27a" opacity=".7"/>
+            <rect x="470" y="306" width="150" height="9" rx="4" fill="#ffffff" opacity=".3"/>
+            <circle cx="607" cy="120" r="26" fill="#ffe6be" opacity=".85"/>
+            <path d="M92 300v-92h70v92" fill="#2b3648"/>
+            <rect x="108" y="232" width="38" height="30" rx="3" fill="#ffcf9e" opacity=".7"/>
+          </svg>
+        </div>
+        <div class="body">
+          <div class="meta-row"><span class="tag">城市探索</span><span>作者：阿昼</span><span>播放 <b>286.4 万</b></span><span>点赞 <b>9.8 万</b></span></div>
+          <h3>《六点半的巷口》第一集：一笼包子的蒸汽，是一座城市最早的灯</h3>
+          <p style="margin-top:8px">镜头跟着摊主老陈从四点起床开始，和面、生火、摆桌，再到第一位客人。没有旁白，只有环境声和偶尔的方言。久久摸把它放进本周焦点，因为它拍出了“日常”两个字的重量。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">9821</span></button>
+            <button class="mini-btn heart" type="button">♡ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+      <div class="focus-list">
+        <article class="focus-item">
+          <div class="num">02</div>
+          <div>
+            <h3>《旧书修复师的 92 分钟》</h3>
+            <p>作者：纸上工作室 · 深度记录一位修复师如何用鬃刷与浆糊，让一本 1936 年的书重新翻开。</p>
+            <span class="watch-dot">▶ 播放 74.2 万</span>
+          </div>
+        </article>
+        <article class="focus-item">
+          <div class="num">03</div>
+          <div>
+            <h3>《夜行单车：环湖 43 公里》</h3>
+            <p>作者：小野向北 · 城市探索与户外活动结合，用第一视角记录夜间骑行的风声与路灯。</p>
+            <span class="watch-dot">▶ 播放 51.6 万</span>
+          </div>
+        </article>
+        <article class="focus-item">
+          <div class="num">04</div>
+          <div>
+            <h3>《一个人吃饭的第 365 天》</h3>
+            <p>作者：九月食记 · 治愈影像与美食烹饪，强调“好好吃饭”这件小事的力量。</p>
+            <span class="watch-dot">▶ 播放 39.8 万</span>
+          </div>
+        </article>
+        <article class="focus-item">
+          <div class="num">05</div>
+          <div>
+            <h3>《剪辑台上的一百次删除》</h3>
+            <p>作者：半帧 · 创作幕后与教程干货，拆解一支 3 分钟短片如何做取舍。</p>
+            <span class="watch-dot">▶ 播放 33.1 万</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- M3 热门视频流 -->
+<section class="section section-alt" id="videos" aria-labelledby="videosTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Trending 热门视频流</span>
+      <h2 id="videosTitle">久久摸热门视频流：6 支值得加入播放列表的精品内容</h2>
+      <p class="lead">按近 7 日播放、完播与收藏综合排序。你可以在搜索框输入“城市”“手作”“访谈”等关键词，快速筛选想看的久久摸视频内容。</p>
+    </div>
+    <div class="video-list">
+
+      <article class="video-item featured-video">
+        <div>
+          <div class="tag-row"><span class="tag">深度测评</span><span class="tag blue">科技前沿</span><span class="tag green">高清</span></div>
+          <h3>《把一台旧相机用到极限：12 支镜头里的同一座城》</h3>
+          <p>作者把同一场景用 12 支不同焦段的镜头重拍，并从画面语言讲到设备选择。适合正在学习构图与镜头语言的创作者收藏。</p>
+          <div class="metrics"><span>作者 <b>半帧</b></span><span>播放 <b>128.7 万</b></span><span>点赞 <b>4.6 万</b></span><span>收藏 <b>2.1 万</b></span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">46012</span></button>
+            <button class="mini-btn heart" type="button">♡ 收藏</button>
+            <button class="mini-btn share-btn" type="button">↗ 分享</button>
+          </div>
+        </div>
+        <div class="video-thumb">
+          <div class="thumb">
+            <svg viewBox="0 0 360 203" role="img" aria-label="视频缩略图：一排相机镜头整齐排列在深色桌面上">
+              <rect width="360" height="203" fill="#1c2430"/>
+              <rect y="142" width="360" height="61" fill="#121821"/>
+              <g fill="#39465a">
+                <circle cx="66" cy="104" r="31"/><circle cx="140" cy="104" r="31"/><circle cx="214" cy="104" r="31"/><circle cx="288" cy="104" r="31"/>
+              </g>
+              <g fill="#ff8a5c">
+                <circle cx="66" cy="104" r="14"/><circle cx="140" cy="104" r="14"/><circle cx="214" cy="104" r="14"/><circle cx="288" cy="104" r="14"/>
+              </g>
+              <rect x="46" y="158" width="60" height="8" rx="4" fill="#ffffff" opacity=".22"/>
+              <rect x="46" y="174" width="120" height="8" rx="4" fill="#ffffff" opacity=".14"/>
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="tag-row"><span class="tag">人物访谈</span><span class="tag blue">文化访谈</span></div>
+          <h3>《修复一本旧书需要几步？和纸上工作室聊 3 小时》</h3>
+          <p>从工具、纸张到修复伦理，访谈拆成 5 个章节，适合慢速观看。久久摸为这期节目配了完整文字稿，方便反复查阅。</p>
+          <div class="metrics"><span>作者 <b>纸上工作室</b></span><span>播放 <b>96.3 万</b></span><span>点赞 <b>3.4 万</b></span><span>收藏 <b>1.7 万</b></span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">34120</span></button>
+            <button class="mini-btn heart" type="button">♡ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="tag-row"><span class="tag">教程干货</span><span class="tag green">实用技巧</span></div>
+          <h3>《三分钟学会环境声采集：手机也能录出电影感》</h3>
+          <p>从收音位置、防风毛套到后期降噪，作者给出可复制的操作步骤，并附上三段对比音频，适合初次尝试独立拍摄的创作者。</p>
+          <div class="metrics"><span>作者 <b>半帧</b></span><span>播放 <b>88.9 万</b></span><span>点赞 <b>3.1 万</b></span><span>收藏 <b>2.3 万</b></span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">30988</span></button>
+            <button class="mini-btn heart" type="button">♡ 收藏</button>
+            <button class="mini-btn share-btn" type="button">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="tag-row"><span class="tag">城市探索</span><span class="tag blue">在地文化</span></div>
+          <h3>《沿着河走一天：从旧码头到新社区》</h3>
+          <p>作者用一条河串起 6 个地点，采访 3 位老居民。它不是攻略，而是一份关于城市如何变化的影像笔记。</p>
+          <div class="metrics"><span>作者 <b>小野向北</b></span><span>播放 <b>76.2 万</b></span><span>点赞 <b>2.7 万</b></span><span>收藏 <b>1.2 万</b></span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">27104</span></button>
+            <button class="mini-btn heart" type="button">♡ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="tag-row"><span class="tag">手作DIY</span><span class="tag">品牌故事</span></div>
+          <h3>《做一只木勺：从一块边角料到餐桌上的日常》</h3>
+          <p>镜头完整记录木勺的 7 道工序，并穿插木作师傅对“耐用”与“手感”的理解。久久摸原创栏目《手上有活》第二期。</p>
+          <div class="metrics"><span>作者 <b>木见手作</b></span><span>播放 <b>64.5 万</b></span><span>点赞 <b>2.2 万</b></span><span>收藏 <b>1.4 万</b></span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">22086</span></button>
+            <button class="mini-btn heart" type="button">♡ 收藏</button>
+            <button class="mini-btn share-btn" type="button">↗ 分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="video-item">
+        <div>
+          <div class="tag-row"><span class="tag">情感故事</span><span class="tag green">治愈影像</span></div>
+          <h3>《给十年前自己的一通电话》</h3>
+          <p>一支安静的短纪录片，几位普通人对着镜头说出想对过去说的话。适合在夜里一个人看，也适合和重要的人一起看。</p>
+          <div class="metrics"><span>作者 <b>阿昼</b></span><span>播放 <b>59.1 万</b></span><span>点赞 <b>2.9 万</b></span><span>收藏 <b>1.1 万</b></span></div>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button">👍 点赞 <span class="like-num">29017</span></button>
+            <button class="mini-btn heart" type="button">♡ 收藏</button>
+            <button class="mini-btn copy-btn" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- M4 专题企划 -->
+<section class="section" id="special" aria-labelledby="specialTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Series 专题企划</span>
+      <h2 id="specialTitle">久久摸专题企划：把同一主题，拍到更深的地方</h2>
+      <p class="lead">每季度，久久摸官方会联合创作者发起一个主题企划。它不是比赛，而是一次共同创作——让不同视角在同一个题目下相遇。</p>
+    </div>
+    <div class="special-grid">
+      <article class="special-card">
+        <h3>冬日影像季 · 窗内窗外</h3>
+        <span class="status">更新中 · 已上线 24 条</span>
+        <p>记录冬天里的一扇窗：有人看雪，有人等外卖，有人只是发呆。重在情绪与细节。</p>
+        <ul class="special-list">
+          <li>《窗台上的第三盆绿植》</li>
+          <li>《六楼的灯亮到几点》</li>
+          <li>《雪落在旧空调外机上》</li>
+        </ul>
+      </article>
+      <article class="special-card">
+        <h3>手上有活 · 手作现场</h3>
+        <span class="status">更新中 · 已上线 18 条</span>
+        <p>关注匠人与手艺：木作、织补、修表、制陶。慢工出细活，也慢工出好片。</p>
+        <ul class="special-list">
+          <li>《补一只穿了八年的鞋》</li>
+          <li>《陶土在指尖醒过来》</li>
+          <li>《修表师的一天从放大镜开始》</li>
+        </ul>
+      </article>
+      <article class="special-card">
+        <h3>城市十二时辰 · 第四季</h3>
+        <span class="status soon">报名中 · 12 月开机</span>
+        <p>用一天 12 个时辰切分城市，鼓励创作者认领一个时段，拍下属于它的声音。</p>
+        <ul class="special-list">
+          <li>《寅时：菜市场的第一车菜》</li>
+          <li>《午时：写字楼电梯口》</li>
+          <li>《亥时：末班公交的最后一排》</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- M5 创作者矩阵 -->
+<section class="section section-alt" id="creators" aria-labelledby="creatorsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Creators 创作者</span>
+      <h2 id="creatorsTitle">久久摸创作者矩阵：一群把镜头当笔的人</h2>
+      <p class="lead">他们是久久摸内容生态里最具体的部分。以下 6 位创作者长期稳定更新，作品覆盖城市、手作、影像技术与生活记录。</p>
+    </div>
+    <div class="author-grid">
+
+      <article class="author-card">
+        <div class="avatar a1" aria-hidden="true">昼</div>
+        <div class="author-body">
+          <h3>阿昼 <span class="role">签约创作者</span></h3>
+          <p>擅长城市探索与人物记录。习惯清晨出门，用长镜头等待一个自然的瞬间。作品节奏偏慢，但信息密度很高，常被站内创作者当作观察练习的参考。</p>
+          <div class="author-stats"><span>作品 <b>86</b></span><span>粉丝 <b>42.6 万</b></span><span>领域 <b>城市 / 人物</b></span></div>
+          <div class="author-actions">
+            <button class="mini-btn author-btn" type="button" data-author="阿昼｜城市探索创作者，作品 86 支，粉丝 42.6 万。长期用清晨与夜间的自然光记录城市，强调“不打扰的观察”。">查看简介</button>
+            <button class="mini-btn" type="button">关注</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar a2" aria-hidden="true">帧</div>
+        <div class="author-body">
+          <h3>半帧 <span class="role">影像技术</span></h3>
+          <p>专注剪辑、镜头语言与设备测评。讲解清楚，几乎每期都给可执行的步骤。他坚持在片尾放出失败版本，让观众看到“成片之外”的过程。</p>
+          <div class="author-stats"><span>作品 <b>112</b></span><span>粉丝 <b>58.3 万</b></span><span>领域 <b>技术 / 测评</b></span></div>
+          <div class="author-actions">
+            <button class="mini-btn author-btn" type="button" data-author="半帧｜影像技术创作者，作品 112 支，粉丝 58.3 万。擅长把复杂的剪辑逻辑拆成可复制步骤。">查看简介</button>
+            <button class="mini-btn" type="button">关注</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar a3" aria-hidden="true">纸</div>
+        <div class="author-body">
+          <h3>纸上工作室 <span class="role">文化访谈</span></h3>
+          <p>由两位纪录片从业者组成，专注手艺与知识类访谈。他们更愿意花三小时聊天，再剪出二十分钟。作品被多家机构收录为教学案例。</p>
+          <div class="author-stats"><span>作品 <b>54</b></span><span>粉丝 <b>31.9 万</b></span><span>领域 <b>访谈 / 文化</b></span></div>
+          <div class="author-actions">
+            <button class="mini-btn author-btn" type="button" data-author="纸上工作室｜文化访谈创作者，作品 54 支，粉丝 31.9 万。以长访谈与手艺记录见长，强调耐心和上下文。">查看简介</button>
+            <button class="mini-btn" type="button">关注</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar a4" aria-hidden="true">野</div>
+        <div class="author-body">
+          <h3>小野向北 <span class="role">户外记录</span></h3>
+          <p>白天上班，晚上骑行。她把通勤路线拍成系列，把城市边缘的荒地拍出另一种浪漫。她说：“不是远方才叫户外。”</p>
+          <div class="author-stats"><span>作品 <b>67</b></span><span>粉丝 <b>26.4 万</b></span><span>领域 <b>户外 / 城市</b></span></div>
+          <div class="author-actions">
+            <button class="mini-btn author-btn" type="button" data-author="小野向北｜户外记录创作者，作品 67 支，粉丝 26.4 万。擅长夜骑与城市边缘探索，画面充满风声与路灯。">查看简介</button>
+            <button class="mini-btn" type="button">关注</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar a5" aria-hidden="true">木</div>
+        <div class="author-body">
+          <h3>木见手作 <span class="role">手作匠人</span></h3>
+          <p>木作工坊主理人，拍视频起初只是为了记录订单进度，后来成了固定栏目。他坚持不加速，让观众完整看到一件器物成型的时间。</p>
+          <div class="author-stats"><span>作品 <b>73</b></span><span>粉丝 <b>23.7 万</b></span><span>领域 <b>手作 / 生活</b></span></div>
+          <div class="author-actions">
+            <button class="mini-btn author-btn" type="button" data-author="木见手作｜手作匠人创作者，作品 73 支，粉丝 23.7 万。专注木作全流程记录，强调耐用与手感。">查看简介</button>
+            <button class="mini-btn" type="button">关注</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="author-card">
+        <div class="avatar a1" aria-hidden="true">九</div>
+        <div class="author-body">
+          <h3>九月食记 <span class="role">生活记录</span></h3>
+          <p>用一人食记录生活节奏，擅长把普通食材拍得很有食欲。她的视频里常有一句轻声的“开饭了”，被很多观众当成固定陪伴。</p>
+          <div class="author-stats"><span>作品 <b>95</b></span><span>粉丝 <b>36.8 万</b></span><span>领域 <b>美食 / 治愈</b></span></div>
+          <div class="author-actions">
+            <button class="mini-btn author-btn" type="button" data-author="九月食记｜生活记录创作者，作品 95 支，粉丝 36.8 万。专注一人食与日常治愈影像，强调好好吃饭。">查看简介</button>
+            <button class="mini-btn" type="button">关注</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- M8 用户评价 -->
+<section class="section" id="reviews" aria-labelledby="reviewsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Voice 用户评价</span>
+      <h2 id="reviewsTitle">久久摸用户评价：来自观众与创作者的 8 条真实反馈</h2>
+      <p class="lead">我们相信口碑来自每一次具体观看。以下评价来自站内活动与创作者问卷，未经修饰。</p>
+    </div>
+
+    <div class="rating-summary">
+      <div>
+        <div class="score">4.8<small>/5</small></div>
+        <div class="muted" style="font-size:12.5px;font-weight:600">基于 3,216 份有效评价</div>
+      </div>
+      <div class="rating-bars">
+        <div><span>内容质量</span><span class="bar"><i style="width:96%"></i></span><b>4.9</b></div>
+        <div><span>观看体验</span><span class="bar"><i style="width:92%"></i></span><b>4.8</b></div>
+        <div><span>创作者支持</span><span class="bar"><i style="width:88%"></i></span><b>4.7</b></div>
+        <div><span>社区氛围</span><span class="bar"><i style="width:90%"></i></span><b>4.8</b></div>
+      </div>
+    </div>
+
+    <div class="comment-grid">
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a2" aria-hidden="true">林</span><b>林小满</b><span>观众 · 关注 2 年</span></div>
+        <p>最喜欢久久摸的一点是不催更。这里的创作者好像都有自己的节奏，反而让我愿意等更新，也更愿意认真看完。</p>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+      </article>
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a3" aria-hidden="true">周</span><b>周在野</b><span>创作者 · 入驻 11 个月</span></div>
+        <p>投稿流程很清楚，审核会给具体的修改建议，不是一句“未通过”就结束。我第一次收到分镜反馈，才知道问题在哪。</p>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+      </article>
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a1" aria-hidden="true">陈</span><b>陈默</b><span>观众</span></div>
+        <p>画质稳定，广告也不打断观看。晚上投屏看城市探索系列，很安静，像有人在旁边慢慢讲一件事。</p>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+      </article>
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a4" aria-hidden="true">许</span><b>许一禾</b><span>学生 · 影像社团</span></div>
+        <p>教程真的很实用。之前拍作业不会收音，看完《三分钟学会环境声采集》照着做，小组作业分数直接上去了。</p>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+      </article>
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a5" aria-hidden="true">木</span><b>木头人</b><span>观众 · 收藏 214 条</span></div>
+        <p>收藏夹已经放不下了。希望以后能按专题批量收藏，我经常想把一个系列一次性存下来慢慢看。</p>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+      </article>
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a1" aria-hidden="true">唐</span><b>唐九斤</b><span>创作者 · 美食方向</span></div>
+        <p>平台对原创的保护做得比较认真，搬运内容处理得很快。作为认真做内容的人，这点让我比较安心。</p>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+      </article>
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a2" aria-hidden="true">高</span><b>高小满</b><span>观众</span></div>
+        <p>有一说一，专题更新频率可以再快一点。不过每次上线的内容质量都对得起等待，还是愿意继续蹲。</p>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+      </article>
+      <article class="comment">
+        <div class="comment-head"><span class="avatar a3" aria-hidden="true">纸</span><b>纸上谈兵</b><span>机构用户</span></div>
+        <p>我们把久久摸的文化访谈当作社团放映素材，画面和字幕都很规范，适合做讨论课。希望增加可下载的字幕文件。</p>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 品牌深度解析 800+ 字 -->
+<section class="section section-alt" id="analysis" aria-labelledby="analysisTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Insight 品牌解析</span>
+      <h2 id="analysisTitle">久久摸关键词解析：一个视频品牌如何把“久久看”变成长期陪伴</h2>
+      <p class="lead">这不是一份自我介绍，而是一次对“久久摸”这个名字的拆解。为什么是“久久”，为什么是“摸”，以及这两个字如何落在一支视频的制作流程里。</p>
+    </div>
+    <div class="analysis">
+      <div class="analysis-body">
+        <h3>一、“久久”：长期主义是视频内容的基本功</h3>
+        <p>“久久”首先是一个时间词。视频行业最不缺的是一夜爆红，最缺的是持续更新与稳定质量。久久摸从创立第一天起，就把“持续运营”写进内容排期：每周固定更新、每季度固定专题、每位签约创作者固定最低更新量。我们不鼓励用同一种模板批量生产，也不追求把每条片子都做成“爆款”。在久久摸看来，一支视频的价值不止于播放量，更在于它是否值得被反复观看、被收藏、被引用。我们把这套标准称为“可回看性”：三个月后再打开，画面和观点仍然成立。</p>
+        <p>为了守住“久久”，久久摸在机制上做了三件事。第一，建立选题库与审片会，避免内容同质化；第二，为创作者提供长期合约与稳定分成，让他们不必靠极端标题换取短期流量；第三，保留人工编辑推荐位，让慢内容也能被看见。企业级的品牌调性不是冷冰冰的规模，而是愿意为一个更慢的标准付出成本。这也是久久摸官网坚持展示完整创作者档案、完整专题目录和完整评价体系的原因。</p>
+
+        <h3>二、“摸”：真实感来自可以触摸的细节</h3>
+        <p>“摸”是一个动作词。它意味着靠近、感受、确认。落到视频里，就是拍出手能摸到的东西：木头的纹理、包子的蒸汽、旧书页的毛边、夜里路灯下的风。久久摸把这种质感称为“触感镜头”。我们要求创作者在拍摄前回答一个问题：这条视频里，哪个瞬间是可以被“摸到”的？如果答不出来，就继续找。这个要求听起来感性，但在执行上非常具体——它决定了机位高低、镜头长短、环境声是否保留、旁白是否需要。</p>
+        <p>久久摸的内容生态因此呈现出一种共同的质地：不过度包装，不滥用音乐，不把情绪推到观众脸上。我们更愿意保留一段三秒的安静，让画面自己说话。社区里的观众也慢慢形成了这种观看习惯，他们会为一段环境声留言，会讨论一个镜头的取舍。这种互动不是热闹的，但是它真实、温暖，并且能形成力量。</p>
+
+        <h3>三、视频品牌官网：把“官方”做成一种可验证的承诺</h3>
+        <p>很多人对“官网”两个字的期待，是权威与准确。久久摸作为品牌官方网站，把这点落实为三条可验证的承诺。第一，内容来源可追溯：每支视频都标注创作者、发布时间与所属专题，搬运与二创有清晰规则。第二，数据口径透明：播放、点赞、收藏按统一规则统计，不制造虚高数字。第三，服务入口明确：投稿、合作、举报、帮助中心都有固定入口，而不是藏在角落。对企业而言，官网不是一张门面图，而是品牌与用户之间的长期契约。</p>
+        <p>久久摸所在的垂直领域是视频创作与内容社区。我们清楚行业领先不只是一个形容词，它意味着更高的审片标准、更严格的版权流程、更耐心的创作者服务。我们把这套能力称为“内容生态”：平台提供工具与规则，创作者提供作品与视角，观众提供反馈与口碑，三方共同维护品质。任何一个环节偷懒，都会让“久久”变成一句空话。</p>
+
+        <h3>四、面向未来：让更多人敢于按下录制键</h3>
+        <p>久久摸的下一步，是把创作门槛再降低一点，把观看体验再提高一点。我们会持续更新教程与灵感栏目，开放更多素材与模板，让第一次拍片的人也能完成一支完整的作品；同时优化高清播放与字幕规范，让观看更舒适。我们也会继续做专题、做访谈、做城市影像档案，把这些内容沉淀为可被检索的长期资产。品牌故事不是写在简介里的句子，而是一部接一部作品累积出来的信任。</p>
+        <p>如果你也相信慢一点、真一点的内容值得被更多人看到，欢迎来到久久摸。你可以只是安静地看，也可以拿起相机，成为下一位被推荐的新人。我们在这里，持续运营，持续等待好内容。</p>
+      </div>
+      <aside class="analysis-aside" aria-label="品牌关键词速览">
+        <h3>品牌关键词速览</h3>
+        <div class="kv">
+          <div><span>品牌定位</span><b>视频内容社区</b></div>
+          <div><span>核心主张</span><b>可回看的内容</b></div>
+          <div><span>内容标准</span><b>原创 · 高清 · 真实</b></div>
+          <div><span>创作者规模</span><b>420 位签约</b></div>
+          <div><span>更新节奏</span><b>每周 3 期</b></div>
+          <div><span>专题频率</span><b>每季度 1 个</b></div>
+        </div>
+        <div class="quote">“久久摸相信，好视频不是被推出来的，是被留下来、被反复打开的。”</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- M10 企业动态 + M11 合作 + M12 FAQ + M13 联系 -->
+<section class="section" id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Newsroom 企业动态</span>
+      <h2 id="newsTitle">久久摸企业动态：近期更新与官方发布</h2>
+      <p class="lead">以下为 2026 年 11 月前后的品牌资讯与内容更新，均来自久久摸官方发布。</p>
+    </div>
+
+    <div class="grid grid-2" style="align-items:start;gap:30px">
+      <div>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-11-24">11-24</time>
+            <div><h3>「冬日影像季 · 窗内窗外」专题上线</h3><p>首批 24 支短片开放观看，投稿通道同步开启，预计 12 月中旬公布编辑推荐名单。</p></div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-18">11-18</time>
+            <div><h3>创作者扶持计划第四期名单公示</h3><p>本期共 36 位创作者入选，覆盖城市探索、手作、文化访谈等方向，扶持周期 6 个月。</p></div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-09">11-09</time>
+            <div><h3>高清播放与字幕规范更新</h3><p>平台统一了字幕字号与安全边距，新增中英双语字幕模板，创作者可在后台直接套用。</p></div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-30">10-30</time>
+            <div><h3>《手上有活》第二季正式收官</h3><p>本季共 12 期，累计播放 860 万次，木作、织补、修表等手艺内容获得较高完播率。</p></div>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-15">10-15</time>
+            <div><h3>版权保护专项行动阶段说明</h3><p>处理搬运与侵权内容 1,240 条，新增创作者申诉绿色通道，平均处理时长缩短至 36 小时。</p></div>
+          </article>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:14px">合作品牌与伙伴</h3>
+        <div class="partner-row" style="margin-bottom:26px">
+          <div class="partner"><span class="dot">合</span>城市影像档案馆</div>
+          <div class="partner"><span class="dot">光</span>光屿相机</div>
+          <div class="partner"><span class="dot">木</span>木见工坊</div>
+          <div class="partner"><span class="dot">书</span>纸上有声书店</div>
+          <div class="partner"><span class="dot">野</span>向北户外</div>
+          <div class="partner"><span class="dot">帧</span>半帧影像实验室</div>
+        </div>
+
+        <h3 style="margin-bottom:14px">常见问题</h3>
+        <div class="faq">
+          <details>
+            <summary>久久摸是做什么的？</summary>
+            <p>久久摸是一个以原创视频为核心的官方内容社区，提供城市探索、手作、访谈、影像教程等精品内容，并为创作者提供投稿、扶持与合作通道。</p>
+          </details>
+          <details>
+            <summary>如何向久久摸投稿？</summary>
+            <p>点击页面中的“投稿入口”，填写作品链接与简介即可。我们会在 5 个工作日内给出初审意见，通过后会进入编辑推荐池。</p>
+          </details>
+          <details>
+            <summary>投稿对画质有要求吗？</summary>
+            <p>建议 1080P 及以上，横屏 16:9 优先。若为竖屏内容，请在投稿时注明，我们会按移动端专题标准评估。高清与稳定是基础要求。</p>
+          </details>
+          <details>
+            <summary>平台如何保护原创内容？</summary>
+            <p>久久摸对搬运与洗稿设有专门审核流程，创作者可通过举报入口提交证据。平台会依据规则处理，并向举报人反馈结果。</p>
+          </details>
+          <details>
+            <summary>专题企划可以个人报名吗？</summary>
+            <p>可以。每期专题都会开放个人报名通道，不要求粉丝量。我们更关注选题角度与完成度，而不是账号体量。</p>
+          </details>
+          <details>
+            <summary>观看视频需要付费吗？</summary>
+            <p>目前站内绝大多数内容免费观看。部分合作课程与线下放映会单独说明，不会在观看过程中插入强制付费。</p>
+          </details>
+          <details>
+            <summary>如何联系久久摸官方？</summary>
+            <p>可通过页面底部联系入口留言，或发送邮件至官方合作邮箱。企业合作请注明机构名称与需求方向，便于我们快速响应。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- M13 联系/投稿 -->
+<section class="section-tight" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <div class="contact-band">
+      <div>
+        <h2 id="contactTitle">把你的作品，交给久久摸</h2>
+        <p>无论你是刚拿起相机的第一支短片，还是已经拍了三年。久久摸官方投稿通道长期开放，期待与你一起把真实的内容留下来。</p>
+      </div>
+      <div class="contact-actions">
+        <button class="btn btn-primary" id="submitOpen" type="button">投稿入口</button>
+        <button class="btn btn-ghost" id="feedbackOpen" type="button">反馈 / 举报</button>
+        <button class="btn btn-ghost copy-btn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S8 页脚 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" aria-hidden="true">久</span>
+          <b>久久摸</b>
+        </div>
+        <p>久久摸官方网站 · 视频内容社区。我们深耕视频创作垂直领域，坚持原创、正版与高清输出，为创作者与企业搭建值得信赖的内容生态。</p>
+        <p style="margin-top:14px">官方发布 · 精品内容 · 持续运营中</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">热门视频流</a>
+        <a href="#special">专题企划</a>
+        <a href="#creators">创作者矩阵</a>
+      </div>
+      <div>
+        <h3>关于久久摸</h3>
+        <a href="#analysis">品牌关键词解析</a>
+        <a href="#news">企业动态</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div>
+        <h3>参与与联系</h3>
+        <a href="#contact">投稿入口</a>
+        <a href="#contact">合作洽谈</a>
+        <a href="#contact">反馈与举报</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 久久摸（JIUMOU）版权所有 · 持续运营中</span>
+      <span>网络文化经营许可证：示例编号 2026-JM-001 · 备案号：示例备案 2026 号</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 回到顶部 -->
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <h3 id="submitModalTitle">久久摸投稿入口</h3>
+    <p>请填写作品基本信息。初审结果将在 5 个工作日内通过站内消息或邮件通知。</p>
+    <form id="submitForm">
+      <div class="field"><label for="sName">称呼 / 创作者名</label><input id="sName" name="name" type="text" placeholder="例如：阿昼" required></div>
+      <div class="field"><label for="sLink">作品链接</label><input id="sLink" name="link" type="url" placeholder="https:// 或网盘链接" required></div>
+      <div class="field"><label for="sDesc">作品简介</label><textarea id="sDesc" name="desc" placeholder="用两三句话说明内容方向与亮点"></textarea></div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+  <div class="modal">
+    <h3 id="feedbackTitle">反馈 / 举报</h3>
+    <p>请描述你遇到的问题。涉及版权的内容请附上原作品链接，便于我们核实。</p>
+    <form id="feedbackForm">
+      <div class="field"><label for="fType">问题类型</label><input id="fType" name="type" type="text" placeholder="例如：版权投诉 / 播放异常"></div>
+      <div class="field"><label for="fDesc">详细说明</label><textarea id="fDesc" name="desc" placeholder="请尽量具体描述" required></textarea></div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal">
+    <h3 id="authorModalTitle">创作者简介</h3>
+    <p id="authorModalText">加载中…</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>关闭</button>
+      <button class="btn btn-primary" type="button" id="followFromModal">关注该创作者</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 吸顶高度变量（公告+页头） ---------- */
+  function setStickyHeight(){
+    var shell = document.querySelector('.sticky-shell');
+    if(shell){
+      document.documentElement.style.setProperty('--sticky-h', shell.offsetHeight + 'px');
+    }
+  }
+  setStickyHeight();
+  window.addEventListener('resize', setStickyHeight);
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+  if(navToggle && mobileMenu){
+    navToggle.addEventListener('click', function(){
+      var open = mobileMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+      setStickyHeight();
+    });
+    mobileMenu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mobileMenu.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        setStickyHeight();
+      }
+    });
+  }
+
+  /* ---------- 搜索提示 ---------- */
+  var searchMain = document.getElementById('searchMain');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var keywords = ['城市探索','手作','访谈','教程','治愈','美食','剪辑','户外','创作者','专题'];
+  function doSearch(inputEl, hintEl){
+    if(!inputEl) return;
+    var q = (inputEl.value || '').trim();
+    if(!q){
+      if(hintEl){ hintEl.classList.add('show'); hintEl.innerHTML = '试试搜索：' + keywords.slice(0,4).map(function(k){return '<strong>'+k+'</strong>';}).join('、'); setTimeout(function(){hintEl.classList.remove('show');},2600); }
+      toast('请输入关键词后再搜索');
+      return;
+    }
+    var hit = keywords.filter(function(k){ return q.indexOf(k) !== -1 || k.indexOf(q) !== -1; });
+    if(hintEl){
+      hintEl.classList.add('show');
+      hintEl.innerHTML = hit.length
+        ? '找到 <strong>' + hit.length + '</strong> 个相关方向：' + hit.map(function(k){return '<strong>'+k+'</strong>';}).join('、') + '，已为你定位内容。'
+        : '暂未匹配“<strong>' + q.replace(/[<>&]/g,'') + '</strong>”，为你推荐「城市探索」与「手作」专题。';
+      setTimeout(function(){ hintEl.classList.remove('show'); }, 3200);
+    }
+    var target = document.getElementById('videos');
+    if(target){ target.scrollIntoView({behavior:'smooth', block:'start'}); }
+    toast('已按“' + q + '”为你定位内容');
+  }
+  if(searchBtn && searchMain){ searchBtn.addEventListener('click', function(){ doSearch(searchMain, searchHint); }); }
+  if(searchMain){
+    searchMain.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(searchMain, searchHint); }
+    });
+  }
+  var searchMobile = document.getElementById('searchMobile');
+  var searchMobileBtn = document.getElementById('searchMobileBtn');
+  if(searchMobileBtn && searchMobile){ searchMobileBtn.addEventListener('click', function(){ doSearch(searchMobile, null); }); }
+  if(searchMobile){
+    searchMobile.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(searchMobile, null); }
+    });
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var active = btn.classList.toggle('active');
+      if(numEl){
+        var n = parseInt(numEl.textContent.replace(/[^\d]/g,''),10) || 0;
+        numEl.textContent = active ? n + 1 : Math.max(0, n - 1);
+      }
+      toast(active ? '已点赞，感谢支持久久摸的创作者' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.heart').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '♥ 已收藏' : '♡ 收藏';
+      toast(active ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 分享 / 复制链接 ---------- */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('可分享至微信、微博等平台（演示）');
+    });
+  });
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      copyText('久久摸官方网站 · 原创视频内容社区').then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制');
+      });
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* ---------- 弹窗 ---------- */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('open');
+  }
+  function closeModal(el){
+    if(el) el.classList.remove('open');
+  }
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeModal(mask);
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(b){
+      b.addEventListener('click', function(){ closeModal(mask); });
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ document.querySelectorAll('.modal-mask.open').forEach(closeModal); }
+  });
+
+  var submitOpen = document.getElementById('submitOpen');
+  if(submitOpen){ submitOpen.addEventListener('click', function(){ openModal('submitModal'); }); }
+  var feedbackOpen = document.getElementById('feedbackOpen');
+  if(feedbackOpen){ feedbackOpen.addEventListener('click', function(){ openModal('feedbackModal'); }); }
+
+  var submitForm = document.getElementById('submitForm');
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal(document.getElementById('submitModal'));
+      submitForm.reset();
+      toast('投稿已提交，我们会在 5 个工作日内联系你');
+    });
+  }
+  var feedbackForm = document.getElementById('feedbackForm');
+  if(feedbackForm){
+    feedbackForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      closeModal(document.getElementById('feedbackModal'));
+      feedbackForm.reset();
+      toast('反馈已收到，感谢你帮助久久摸变得更好');
+    });
+  }
+
+  /* ---------- 作者简介弹窗 ---------- */
+  var authorModal = document.getElementById('authorModal');
+  var authorModalText = document.getElementById('authorModalText');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-author') || '这位创作者长期在久久摸发布原创视频。';
+      if(authorModalText) authorModalText.textContent = text;
+      openModal('authorModal');
+    });
+  });
+  var followFromModal = document.getElementById('followFromModal');
+  if(followFromModal){
+    followFromModal.addEventListener('click', function(){
+      closeModal(authorModal);
+      toast('已关注该创作者，更新会出现在你的首页');
+    });
+  }
+
+  /* ---------- 卡片入场（轻量） ---------- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.08});
+    document.querySelectorAll('.card, .focus-item, .special-card, .author-card, .comment, .video-item, .news-item').forEach(function(el){
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(10px)';
+      el.style.transition = 'opacity .5s ease, transform .5s ease';
+      io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+  </html>
